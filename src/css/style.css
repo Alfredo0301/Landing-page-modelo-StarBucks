@@ -262,6 +262,17 @@
   }
 }
 
+footer {
+  background-color: var(--color-primary-1);
+  color: var(--color-neutral-0);
+  text-align: center;
+  padding: 1.2rem;
+
+  p {
+    font-size: 1rem;
+  }
+}
+
 @media (min-width: 120rem) {
   #about {
     margin: 4%;
